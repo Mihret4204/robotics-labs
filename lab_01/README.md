@@ -52,3 +52,6 @@ sudo apt install ros-humble-xacro ros-humble-joint-state-publisher-gui ros-humbl
 
 Do the turtlesim tutorials first. Then follow the [diffdrive_bot README](diffdrive_bot/README.md),
 which starts by building this lab's packages.
+
+
+<video src="./lab-01-demo.webm" controls width="800"></video>
