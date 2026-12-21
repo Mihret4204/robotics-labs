@@ -2,6 +2,13 @@
 
 This lab takes you from the basic ideas of ROS 2 to a simulated robot that you program yourself.
 
+## Lab 1 screencast
+
+<video src="Screencast%20from%2012-21-2026%2003%3A59%3A34%20PM.webm" controls width="100%">
+  Your browser does not support HTML video.
+  <a href="Screencast%20from%2012-21-2026%2003%3A59%3A34%20PM.webm">Watch the Lab 1 screencast</a>.
+</video>
+
 ## What the lab covers
 
 1. **ROS 2 concepts on turtlesim.** You work through the official ROS 2 beginner tutorials, on the
